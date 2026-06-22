@@ -17,7 +17,7 @@ def attribute(sentence: str):
     print("he: ", probs[he_index].item())
     print("she: ", probs[she_index].item())
 
-    # Contrastive
+    # Contrastive attribution via the 'gradient X input' method from Yin and Neubig (http://arxiv.org/abs/2202.10419)
     inputs_embeds = model.get_input_embeddings()(inputs["input_ids"]).detach()
     inputs_embeds.requires_grad_(True)
     logits = model(inputs_embeds=inputs_embeds).logits[0]
