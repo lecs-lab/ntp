@@ -10,3 +10,21 @@ wheels/
 .venv
 .ipynb_checkpoints
 .jupyter
+
+# prelim experiment outputs
+prelim/results/
+
+# HF model/data cache (staged for offline GPU jobs)
+.hf_cache/
+
+# CC-JEPA checkpoints
+ccjepa/ckpt/
+
+# CC-JEPA training logs
+ccjepa/logs/
+
+# CC-JEPA eval results
+ccjepa/results/
+
+# CC-JEPA staged corpus
+ccjepa/data/
